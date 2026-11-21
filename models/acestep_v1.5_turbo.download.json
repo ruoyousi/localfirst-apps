@@ -1,0 +1,40 @@
+{
+  "title": "ACE-Step 1.5 Turbo（音乐生成）",
+  "type": "model",
+  "version": "2026-11-21",
+  "license": "Apache-2.0（ModelScope Comfy-Org/ace_step_1.5_ComfyUI_files 仓库标注）",
+  "files": [
+    {
+      "url": "https://modelscope.cn/api/v1/models/Comfy-Org/ace_step_1.5_ComfyUI_files/repo?Revision=master&FilePath=split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+      "backup-url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/split_files/diffusion_models/acestep_v1.5_turbo.safetensors?download=true",
+      "desc": "主扩散模型（Turbo 版，快速音乐生成）",
+      "size": 4787825604,
+      "target": "diffusion_models/acestep_v1.5_turbo.safetensors",
+      "sha256sum": "3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7"
+    },
+    {
+      "url": "https://modelscope.cn/api/v1/models/Comfy-Org/ace_step_1.5_ComfyUI_files/repo?Revision=master&FilePath=split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+      "backup-url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/split_files/text_encoders/qwen_0.6b_ace15.safetensors?download=true",
+      "desc": "文本编码器（Qwen 0.6B）",
+      "size": 1191588248,
+      "target": "text_encoders/qwen_0.6b_ace15.safetensors",
+      "sha256sum": "fd4590c82153b8ddb67e15a2e7aaa8afa8b83a858c8a9b82a4831063156aa7a7"
+    },
+    {
+      "url": "https://modelscope.cn/api/v1/models/Comfy-Org/ace_step_1.5_ComfyUI_files/repo?Revision=master&FilePath=split_files/text_encoders/qwen_4b_ace15.safetensors",
+      "backup-url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/split_files/text_encoders/qwen_4b_ace15.safetensors?download=true",
+      "desc": "文本编码器（Qwen 4B，歌词/提示词理解）",
+      "size": 8379154232,
+      "target": "text_encoders/qwen_4b_ace15.safetensors",
+      "sha256sum": "ffe5ffb855086c2ab55e467e9859fb01894781020a0376484dd19de166b79873"
+    },
+    {
+      "url": "https://modelscope.cn/api/v1/models/Comfy-Org/ace_step_1.5_ComfyUI_files/repo?Revision=master&FilePath=split_files/vae/ace_1.5_vae.safetensors",
+      "backup-url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/split_files/vae/ace_1.5_vae.safetensors?download=true",
+      "desc": "音频 VAE（ACE-Step 1.5）",
+      "size": 337431732,
+      "target": "vae/ace_1.5_vae.safetensors",
+      "sha256sum": "6de92e3a862acd287e08b024ac90f0783a8635451b728721a33ff03565bcb2bb"
+    }
+  ]
+}

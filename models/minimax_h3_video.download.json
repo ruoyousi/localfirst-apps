@@ -1,0 +1,48 @@
+{
+  "title": "MiniMax-H3 视频生成（FL2VA / Ref2VA）",
+  "type": "model",
+  "version": "2026-11-21",
+  "license": "other（MiniMax 官方模型许可及上游仓库说明，以原项目为准）",
+  "files": [
+    {
+      "url": "https://www.modelscope.cn/models/l1ngzi/MiniMax-H3-16G-HiFi/resolve/master/diffusion_models/minimax_h3_fl2va_dit_16g.safetensors?download=true",
+      "backup-url": "https://www.modelscope.cn/api/v1/models/l1ngzi/MiniMax-H3-16G-HiFi/repo?Revision=master&FilePath=diffusion_models%2Fminimax_h3_fl2va_dit_16g.safetensors",
+      "desc": "DiT 主模型（首尾帧转视频 FL2VA，16G 显存量化版）",
+      "size": 28364846456,
+      "target": "diffusion_models/minimax_h3_fl2va_dit_16g.safetensors",
+      "sha256sum": "9b5a64b30140183fe886c3dd7dd3a6ed1513fb6d04187ee8af43c21a16ece1b6"
+    },
+    {
+      "url": "https://www.modelscope.cn/models/l1ngzi/MiniMax-H3-16G-HiFi/resolve/master/diffusion_models/minimax_h3_ref2va_dit_16g.safetensors?download=true",
+      "backup-url": "https://www.modelscope.cn/api/v1/models/l1ngzi/MiniMax-H3-16G-HiFi/repo?Revision=master&FilePath=diffusion_models%2Fminimax_h3_ref2va_dit_16g.safetensors",
+      "desc": "DiT 主模型（参考图转视频 Ref2VA，16G 显存量化版）",
+      "size": 28403358856,
+      "target": "diffusion_models/minimax_h3_ref2va_dit_16g.safetensors",
+      "sha256sum": "ccc424d726086612fc6d5ac0464ccc4d8ff528f944c4c24c287c45862fadab41"
+    },
+    {
+      "url": "https://www.modelscope.cn/models/l1ngzi/MiniMax-H3-16G-HiFi/resolve/master/text_encoders/qwen3vl_text_encoder.safetensors?download=true",
+      "backup-url": "https://www.modelscope.cn/api/v1/models/l1ngzi/MiniMax-H3-16G-HiFi/repo?Revision=master&FilePath=text_encoders%2Fqwen3vl_text_encoder.safetensors",
+      "desc": "文本编码器（Qwen3-VL）",
+      "size": 30552489265,
+      "target": "text_encoders/qwen3vl_text_encoder.safetensors",
+      "sha256sum": "1227805d3cbc93dfa94f59e003e294bd3b7ab2ea7ac283a8e64b54c6b736374f"
+    },
+    {
+      "url": "https://www.modelscope.cn/models/l1ngzi/MiniMax-H3-16G-HiFi/resolve/master/vae/minimax_h3_video_vae_fp16.safetensors?download=true",
+      "backup-url": "https://www.modelscope.cn/api/v1/models/l1ngzi/MiniMax-H3-16G-HiFi/repo?Revision=master&FilePath=vae%2Fminimax_h3_video_vae_fp16.safetensors",
+      "desc": "视频 VAE（fp16）",
+      "size": 5207808496,
+      "target": "vae/minimax_h3_video_vae_fp16.safetensors",
+      "sha256sum": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522"
+    },
+    {
+      "url": "https://www.modelscope.cn/models/l1ngzi/MiniMax-H3-16G-HiFi/resolve/master/vae/minimax_h3_audio_vae_fp32.safetensors?download=true",
+      "backup-url": "https://www.modelscope.cn/api/v1/models/l1ngzi/MiniMax-H3-16G-HiFi/repo?Revision=master&FilePath=vae%2Fminimax_h3_audio_vae_fp32.safetensors",
+      "desc": "音频 VAE（fp32）",
+      "size": 605254808,
+      "target": "vae/minimax_h3_audio_vae_fp32.safetensors",
+      "sha256sum": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48"
+    }
+  ]
+}
