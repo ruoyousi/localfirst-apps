@@ -1,0 +1,13 @@
+{
+  "title": "Qwen3-ASR 1.7B — GGUF q8_0 量化（语音识别）",
+  "license": "Apache-2.0（Qwen3-ASR 官方权重，GGUF 量化版）",
+  "files": [
+    {
+      "url": "https://modelscope.cn/models/yxming99/qwen3-asr-1.7b-gguf/resolve/master/Qwen3-ASR-1.7B-q8_0.gguf",
+      "desc": "q8_0 量化版（语音识别）：audiocpp_gguf 从 Qwen/Qwen3-ASR-1.7B 官方 safetensors 转换，单文件内嵌分词器与配置。支持 30+ 语言、22 种中文方言识别。",
+      "size": 2808210528,
+      "target": "Qwen3-ASR-1.7B-q8_0.gguf",
+      "sha256sum": "86b59e52f36fbf5d07eee58abade8e3d5c9b1d30a7cce3b3e927b94adadb6030"
+    }
+  ]
+}
