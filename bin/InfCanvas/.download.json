@@ -1,15 +1,15 @@
 {
   "title": "InfCanvas 应用",
   "type": "app",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Freeware（免费软件）",
   "files": [
     {
       "url": "https://github.com/ruoyousi/localfirst-apps/releases/download/v1/InfCanvas.zip",
       "desc": "应用包",
-      "size": 10332646,
+      "size": 10507192,
       "target": "InfCanvas.zip",
-      "sha256sum": "6a05b3d93598debc21314ce0649cb498e883181d35cc2adc448a2f0709613321"
+      "sha256sum": "d10b91a1c8c8364b3c17ed38666ff23e65bb3a6565fdcdf44f28ea7c19bb0c17"
     },
     {
       "url": "https://github.com/ruoyousi/localfirst-apps/releases/download/v1/ffmpeg.zip",

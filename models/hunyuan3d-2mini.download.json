@@ -1,0 +1,22 @@
+{
+  "title": "Hunyuan3D-2mini（图片转 3D）",
+  "type": "model",
+  "version": "2026-12-01",
+  "license": "other（腾讯混元社区许可，以 ModelScope Tencent-Hunyuan/Hunyuan3D-2mini 仓库说明为准）",
+  "files": [
+    {
+      "url": "https://www.modelscope.cn/models/Tencent-Hunyuan/Hunyuan3D-2mini/resolve/master/hunyuan3d-dit-v2-mini/model.fp16.safetensors",
+      "desc": "主模型（图片转 3D，fp16）",
+      "size": 3819958234,
+      "target": "diffusion_models/hunyuan3d_dit_v2_mini_fp16.safetensors",
+      "sha256sum": "3cc66f3bea33e4062b7dbc875ffe1d70c4888914aec3e91b60f94e9bd01b522b"
+    },
+    {
+      "url": "https://www.modelscope.cn/models/Tencent-Hunyuan/Hunyuan3D-2mini/resolve/master/hunyuan3d-vae-v2-mini/model.fp16.safetensors",
+      "desc": "3D VAE（fp16）",
+      "size": 428455666,
+      "target": "vae/hunyuan3d_vae_v2_mini_fp16.safetensors",
+      "sha256sum": "64592fce41fe71505e533a24d7a7d573f1bfa2c62de974ce2af0490b65220913"
+    }
+  ]
+}
