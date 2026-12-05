@@ -1,15 +1,15 @@
 {
   "title": "Forges 创作工坊应用",
   "type": "app",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "Proprietary（自有软件，闭源商业许可）",
   "files": [
     {
       "url": "https://github.com/ruoyousi/localfirst-apps/releases/download/v1/Forges.zip",
-      "desc": "应用包",
-      "size": 61426609,
+      "desc": "应用包（含 skill 资源）",
+      "size": 61498472,
       "target": "Forges.zip",
-      "sha256sum": "c60d4116ee32f924fb14d75c4117e8f9e8fe3f9bde5724747f11ba5eddd5dc80"
+      "sha256sum": "8392eea2fadd762c9e01e1f72ba32c104d3b95d052cb99493e5707402eb2bdbb"
     }
   ]
 }

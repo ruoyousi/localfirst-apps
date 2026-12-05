@@ -1,15 +1,15 @@
 {
   "title": "语音工具箱（Lovo）应用",
   "type": "app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "Proprietary（自有软件，闭源商业许可）",
   "files": [
     {
       "url": "https://github.com/ruoyousi/localfirst-apps/releases/download/v1/Lovo.zip",
-      "desc": "应用包",
-      "size": 15794514,
+      "desc": "应用包（含 skill 资源）",
+      "size": 15798570,
       "target": "Lovo.zip",
-      "sha256sum": "3ccd3b744ffe81dbd7e8c8569d1464af026bc6fbdc920062fd0a0431b9e81f84"
+      "sha256sum": "c68d1874fa0901947d46693f062c2d2feef4b67b03eac8876bcfa70a8a9996fe"
     }
   ]
 }

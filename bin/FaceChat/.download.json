@@ -1,15 +1,15 @@
 {
   "title": "FaceChat 应用",
   "type": "app",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Proprietary（自有软件，闭源商业许可）",
   "files": [
     {
       "url": "https://github.com/ruoyousi/localfirst-apps/releases/download/v1/FaceChat.zip",
       "desc": "应用包",
-      "size": 6962533,
+      "size": 6963652,
       "target": "FaceChat.zip",
-      "sha256sum": "af41f1b5c6eb370fecb6da6de4575c849c848f48150f9c20c8cfef79f670091e"
+      "sha256sum": "a623fe4a13cf6288390c3b5a09b8531551a961b56bcb75705bed785f5ca30e19"
     }
   ]
 }
